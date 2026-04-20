@@ -1,0 +1,40 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+        "type": "java",
+        "name": "MainPart1",
+        "request": "launch",
+        "mainClass": "part1_stack_inheritance.MainPart1",
+        "projectName": "hw8_16057c71"
+    },
+    {
+        "type": "java",
+        "name": "Run MainPart1",
+        "request": "launch",
+        "mainClass": "part1_stack_inheritance.MainPart1",
+        "projectName": "HW8"
+    },
+    {
+        "type": "java",
+        "name": "Run MainPart2",
+        "request": "launch",
+        "mainClass": "part2_stack_composition.MainPart2",
+        "projectName": "HW8"
+    },
+    {
+        "type": "java",
+        "name": "Run MainPart3",
+        "request": "launch",
+        "mainClass": "part3_queue_inheritance.MainPart3",
+        "projectName": "HW8"
+    },
+    {
+        "type": "java",
+        "name": "Run MainPart4",
+        "request": "launch",
+        "mainClass": "part4_queue_composition.MainPart4",
+        "projectName": "HW8"
+    }
+]
+}
